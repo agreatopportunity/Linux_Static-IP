@@ -1,5 +1,3 @@
-Yes — **`ip a` is step one**. Here’s the clean full tutorial.
-
 # Ubuntu: Identify Network Device + Current IP + Set Temporary/Permanent Static IP
 
 ## 1. Show all network devices
